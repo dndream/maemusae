@@ -21,7 +21,7 @@ def clean(text):
 
 
 def settings(folder='.'):
-    p = Path(folder) / '.hangukmal.json'
+    p = Path(folder) / '.maemusae.json'
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
 
 

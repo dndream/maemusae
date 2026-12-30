@@ -1,6 +1,6 @@
 import sys, unittest
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'hangukmal' / 'scripts'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'maemusae' / 'scripts'))
 from check import check, diff
 
 

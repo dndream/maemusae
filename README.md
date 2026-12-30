@@ -1,6 +1,6 @@
-# hangukmal
+# 매무새 (maemusae)
 
-AI가 쓴 한국어에서 어색한 곳을 찾아 고치는 스킬과 검사기입니다. 번역투, 직역한 낱말, 섞인 말투, "~함"으로 끊긴 화면 문구, 못 고른 조사(`이(가)`)를 다룹니다. 화면 문구와 게임 설명을 위한 안내가 따로 있습니다.
+매무새는 AI가 쓴 한국어에서 어색한 곳을 찾아 고치는 스킬과 검사기입니다. 번역투, 직역한 낱말, 섞인 말투, "~함"으로 끊긴 화면 문구, 못 고른 조사(`이(가)`)를 다룹니다. 화면 문구와 게임 설명을 위한 안내가 따로 있습니다.
 
 검사기는 컴퓨터 안에서만 돌고 글을 밖으로 보내지 않습니다. Python 3.10 이상이면 되고 따로 설치할 것은 없습니다.
 
@@ -14,21 +14,21 @@ AI가 쓴 한국어에서 어색한 곳을 찾아 고치는 스킬과 검사기�
 
 ## 설치
 
-**Claude Code**: `hangukmal` 폴더를 `~/.claude/skills/`에 넣습니다. 늘 지키게 하려면 `~/.claude/CLAUDE.md`에 `@~/.claude/skills/hangukmal/ALWAYS.md`를 한 줄 적습니다.
+**Claude Code**: `maemusae` 폴더를 `~/.claude/skills/`에 넣습니다. 늘 지키게 하려면 `~/.claude/CLAUDE.md`에 `@~/.claude/skills/maemusae/ALWAYS.md`를 한 줄 적습니다.
 
-**다른 도구**: [ALWAYS.md](hangukmal/ALWAYS.md)의 내용을 지시문 칸(`AGENTS.md`, 맞춤 설정)에 붙입니다.
+**다른 도구**: [ALWAYS.md](maemusae/ALWAYS.md)의 내용을 지시문 칸(`AGENTS.md`, 맞춤 설정)에 붙입니다.
 
 ## 검사기
 
 ```bash
-python hangukmal/scripts/check.py 글.md
-python hangukmal/scripts/check.py --ui 화면문구.txt
-python hangukmal/scripts/check.py --diff 전.md 후.md
+python maemusae/scripts/check.py 글.md
+python maemusae/scripts/check.py --ui 화면문구.txt
+python maemusae/scripts/check.py --diff 전.md 후.md
 ```
 
 `--diff`는 고치는 사이에 숫자, 조건(최대, 이상, 까지), 부정이 바뀌었는지 찾습니다. 뜻이 같다는 보증은 아니므로 마지막에는 직접 읽어야 합니다.
 
-정해진 용어와 내 규칙은 작업 폴더의 `.hangukmal.json`에 적습니다. 형식은 [SKILL.md](hangukmal/SKILL.md)에 있습니다.
+정해진 용어와 내 규칙은 작업 폴더의 `.maemusae.json`에 적습니다. 형식은 [SKILL.md](maemusae/SKILL.md)에 있습니다.
 
 ## 출처와 라이선스
 
